@@ -26,10 +26,11 @@ The alternate proposed by [Issue-247](https://github.com/w3c/browser-payment-api
 * If the browser can satisfy the request then the payment request continues until either the user cancels or the promise resolves with the payment response.
 
 Theoretically this flow could work but from merchants point of view this is not how they intend to present page to the users. **Instead of displaying “Checkout” button, merchants want to show “Pay with Bob Pay” button.** 
+
 There are few reasons why,
-1. Better conversion rate: The button appeals to users as safer and quicker option to checkout
-2. Match behavior from iOS : Apple Pay provides “canMakePayment” API and merchants wants to match this same behavior. 
-3. Better user experience: If BobPay is not available for payment, users are not presented false impression of BobPay as an option and instead they can present checkout experience with basic card payments. (more details on this below)
+* Better conversion rate: The button appeals to users as safer and quicker option to checkout
+* Match behavior from iOS : Apple Pay provides “canMakePayment” API and merchants wants to match this same behavior. 
+* Better user experience: If BobPay is not available for payment, users are not presented false impression of BobPay as an option and instead they can present checkout experience with basic card payments. (more details on this below)
 
 We can already see merchants like Shopify adopting this behavior as it provides above benefits. These merchants present “Pay with Android Pay” behind PaymentRequest API without knowing AndroidPay availability so they could match their iOS behavior. For example,
 
