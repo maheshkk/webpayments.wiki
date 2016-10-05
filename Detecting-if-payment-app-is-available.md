@@ -38,7 +38,7 @@ We can already see merchants like Shopify adopting this behavior as it provides 
 
 (iOS vs Android behavior)
 
-If we would follow WG alternate proposal described in [Issue-247](https://github.com/w3c/browser-payment-api/issues/247), user experience would not be on par with how iOS + Apple Pay users would experience it. 
+If we would follow WG alternate proposal described in [Issue-247](https://github.com/w3c/browser-payment-api/issues/247), and merchants follow "Pay with X App" flow, user experience would not be on par with how iOS + Apple Pay users would experience it. It is up to merchants to decide the behaviour here but it is possible to fix this behavior that would result in better user experience.
 
 ![following WG solution](https://cloud.githubusercontent.com/assets/1053669/19104337/e77bbf66-8aa9-11e6-9cae-a1d8c6286735.jpg)
 
